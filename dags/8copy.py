@@ -25,7 +25,7 @@ from candycrush.sql_builder import build_split_sql, flat_table, load_events, ren
 
 
 with DAG(
-    dag_id="8_etl_flat_event_candycrushsaga_param_cach2",
+    dag_id="suacodemoiabc",
     start_date=datetime(2026, 10, 1),
     schedule="15 9 * * *",
     catchup=False,
