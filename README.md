@@ -2,7 +2,7 @@
 
 Pipeline ETL dữ liệu Candy Crush Saga và kết quả xổ số miền Bắc, chạy trên Airflow 3.3.2, ghi vào BigQuery. Repo đi kèm CI/CD trên GitHub Actions: mọi thay đổi phải qua kiểm tra trước khi merge, merge xong tự deploy lên VM.
 
-## Cấu trúc
+## Cấu trúc.
 
 ```
 .
